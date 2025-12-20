@@ -1,63 +1,187 @@
-# Advanced Technology Research Hub
+<h1 align="center">The Earth is Alive… Are We Listening? 🌎</h1>
 
-🔒 **Anonymous Researcher** | Sharing open-source insights, code, and resources in cutting-edge interdisciplinary technologies.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&center=true&width=620&lines=Plants+Give+Life+Without+Asking;Trees+Breathe+So+We+Can+Live;Save+Nature+Today+for+Tomorrow" alt="Typing SVG" />
+</p>
 
-Focused on self-directed exploration of high-performance systems, propulsion, sensing, security, and AI through simulations and practical implementations.
 
-### Core Research Areas
 
-- 🚀 **Advanced Spaceship Technologies**  
-  Propulsion systems (ion thrusters, Hall-effect thrusters, solar sails), in-space manufacturing, and deep-space architectures.  
-  
-  ![NASA Ion Engine Test Firing](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Ion_Engine_Test_Firing_-_GPN-2000-000482.jpg/1280px-Ion_Engine_Test_Firing_-_GPN-2000-000482.jpg){width=600}  
-  ![X3 Ion Thruster Test](https://assets.newatlas.com/dims4/default/b2f0029/2147483647/strip/true/crop/1618x1080+0+0/resize/1618x1080!/format/webp/quality/90/?url=https%3A%2F%2Fnewatlas-brightspot.s3.amazonaws.com%2Farchive%2Fx3-thruster-2.jpg){width=600}  
-  ![Hall-Effect Thruster Plasma](https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Xenon_hall_thruster.jpg/1200px-Xenon_hall_thruster.jpg){width=600}  
-  ![Solar Sail Deployment](https://cdn.mos.cms.futurecdn.net/nLVrzrKXqpxgkcRRkY9GoK.png){width=600}  
-  ![In-Space 3D Printing](https://plus.nasa.gov/wp-content/uploads/2023/08/NASA-EDGE-Additive-Manufacturing-in-Space-3D-PrintingHorizontal-Hero-16_9-Without-Title.png){width=600}
+---
 
-- ✈️ **Military Aviation & Jet Engine Systems**  
-  Architecture, thermodynamics, hardware-software integration, and high-performance propulsion.  
-  
-  ![Pratt & Whitney F100 Cross Section](https://www.researchgate.net/publication/318655449/figure/fig2/AS:519631816990720@1500901287253/Cross-section-of-the-engine-Pratt-Whitney-F100-PW229-12.png){width=600}  
-  ![Turbojet Diagram](https://thumbs.dreamstime.com/b/turbojet-vector-illustration-diagram-typical-gas-turbine-jet-engine-215133349.jpg){width=600}
+📊 *Contribution Graph Below*
 
-- 📡 **Radar Systems**  
-  FMCW waveforms, Doppler processing, military applications, signal simulations, and secure implementations.  
-  
-  ![FMCW Waveform Diagram](https://www.researchgate.net/publication/344451793/figure/fig1/AS:942155812069376@1601638858000/FMCW-radar-signal-waveform.png){width=600}  
-  ![FMCW Radar Block Diagram](https://wirelesspi.com/wp-content/uploads/2023/10/figure-fmcw-radar-block-diagram.png){width=600}
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ankitkushwaha90&theme=react-dark)
 
-- 🔦 **LIDAR & Multi-Sensor Fusion**  
-  3D mapping, autonomous systems, radar-LIDAR integration for enhanced environmental awareness.  
-  
-  ![LIDAR Point Cloud](https://segments.ai/wp-content/uploads/2023/12/7-3D-point-cloud-models.jpg){width=600}  
-  ![LIDAR 3D Mapping Example](https://www.anolytics.ai/upload/1697017376_lidar-imatge.jpg){width=600}
+---
 
-- 🛡️ **Cybersecurity & Ethical Hacking**  
-  Secure aerospace/defense systems, threat modeling, and AI-driven protections.  
-  
-  ![Aerospace Defense-in-Depth Diagram](https://sparta.aerospace.org/theme/images/space_onion_3_5.png){width=600}
+### 📬 Connect with me:
 
-- 🤖 **AI/ML, LLMs & Local Model Development**  
-  Ollama, Hugging Face integrations, reverse engineering applications, and embedded AI.  
-  
-  ![Ollama and Hugging Face Local Models](https://www.kdnuggets.com/wp-content/uploads/kdn-ollama-hugging-face.png){width=600}
+[🔗 Website](https://web-vite-kappa.vercel.app/) | [🔗 Movies](https://movix-iota-khaki.vercel.app/) | [📧 Email](mailto:ankitkushwahahacker99109@gmail.com) | [👨‍💻 Threads App](https://penetration-testing.vercel.app/)
 
-- 🧠 **Reverse Engineering, Kernel Hacking & Assembly**  
-  Low-level systems analysis for performance and security.  
-  
-  ![Reverse Engineering Example](https://puri.sm/wp-content/uploads/2017/11/validate_upd_config.png){width=600}
+---
 
-- 🌐 **Full-Stack Web & Android App Development**  
-  Building robust, scalable applications with modern frameworks.  
-  
-  ![Full-Stack Architecture Diagram](https://www.spaceo.ca/_next/image/?url=https%3A%2F%2Fwp.spaceo.ca%2Fwp-content%2Fuploads%2F2024%2F08%2FArchitecture-of-Full-Stack-Web-Application.jpg&w=3840&q=75){width=600}
 
-Exploring intersections of aerospace, sensing, AI, and security for next-generation systems. 🚀
+Here’s an updated version of the image sources list from your "About Me" section, with **clickable Markdown links** that will open in a new tab/window (using standard `target="_blank"` behavior in most platforms like GitHub, LinkedIn, or personal sites).
 
-### Repositories
-Public repositories include code simulations, prototypes, technical notes, and resources for replication/extension.
+Copy-paste these directly into your profile for easy, new-tab opening on click:
 
-Contributions welcome via issues or pull requests (technical focus only).
+### 🚀 Advanced Spaceship Technologies
+1. **Solar Electric Propulsion** (Deep Space 1 spacecraft with ion thruster)  
+   Source/Research: NASA JPL Photojournal  
+   [![Deep Space 1](https://photojournal.jpl.nasa.gov/jpeg/PIA04242.jpg)](https://photojournal.jpl.nasa.gov/catalog/PIA04242)  
+   [Open NASA JPL page →](https://photojournal.jpl.nasa.gov/catalog/PIA04242)
 
-> Knowledge shared anonymously — advancing technology collectively.
+2. **In-Space Propulsion** (Figure from NASA Small Spacecraft Technology State-of-the-Art report)  
+   Source/Research: NASA Small Spacecraft Technology  
+   [Open NASA In-Space Propulsion chapter (2022 report) →](https://www.nasa.gov/smallsat-institute/sst-soa/in-space_propulsion/)  
+   (Full PDF: [2022 Report](https://www.nasa.gov/wp-content/uploads/2023/05/2022-soa-full.pdf))
+
+3. **Hall Thruster** (NASA's Hall-effect thruster testing)  
+   Source/Research: NASA Glenn Research Center / STMD  
+   [Open NASA Solar Electric Propulsion page →](https://www.nasa.gov/directorates/stmd/solar-electric-propulsion/)
+
+4. **Ion Thrusters Test** (NEXT ion engine testing)  
+   Source/Research: NASA Glenn Research Center  
+   [Open NASA NEXT Ion Thruster page →](https://www1.grc.nasa.gov/space/sep/gridded-ion-thrusters-next-c/)
+
+### ✈️ Military Aviation & Jet Engine Systems
+5. **Turbojet Diagram** (Vector illustration of gas turbine jet engine)  
+   Source/Research: Dreamstime stock illustration  
+   [Open Dreamstime source →](https://www.dreamstime.com/turbojet-vector-illustration-diagram-typical-gas-turbine-jet-engine-image215133349)
+
+6. **Turbofan Anatomy** (Cross-section diagram)  
+   Source/Research: Common engineering diagrams (similar on Wikipedia/ResearchGate)  
+   [Open example turbofan cross-section →](https://www.researchgate.net/figure/Cross-section-of-a-turbofan-engine-1_fig1_334737601)
+
+### 📡 Radar Systems
+7. **Radar Concept** (Basic radar system illustration)  
+   Source/Research: MSU ECE 480 Capstone Project (Spring 2012)  
+   [Open project page →](https://www.egr.msu.edu/classes/ece480/capstone/spring12/group05/)
+
+8. **FMCW Block Diagram** (Heterodyne FMCW with six-port mixer)  
+   Source/Research: ResearchGate academic paper  
+   [Open paper with diagram →](https://www.researchgate.net/figure/Block-diagram-of-the-heterodyne-FMCW-radar-sensor-with-a-six-port-double-balanced-mixer-a_fig3_228639224)
+
+### 🔦 LIDAR & Multi-Sensor Fusion
+9. **LIDAR Fusion Detection** (Sensor fusion figure)  
+   Source/Research: MDPI World Electric Vehicle Journal  
+   [Open article →](https://www.mdpi.com/2032-6653/16/3/306)
+
+10. **LIDAR Automotive** (LeddarTech solid-state LIDAR)  
+    Source/Research: LeddarTech (circa 2016 Vu8 launch)  
+    [Open LeddarTech archive/news →](https://leddartech.com/leddartech-launches-leddarvu-new-scalable-platform-towards-high-resolution-lidar/)
+
+### 🛡️ Cybersecurity & Ethical Hacking
+11. **AI Cybersecurity** (AI in cyber defense illustration)  
+    Source/Research: Webasha Technologies blog  
+    [Open blog post →](https://www.webasha.com/blog/the-role-of-ai-in-modern-cybersecurity-how-artificial-intelligence-is-transforming-threat-detection-and-cyber-defense)
+
+### 🤖 AI/ML, LLMs & Local Model Development
+12. **Hugging Face vs Ollama** (Comparison table/screenshot)  
+    Source/Research: Collabnix blog  
+    [Open comparison article →](https://collabnix.com/hugging-face-vs-ollama-the-complete-technical-deep-dive-guide-for-local-ai-development-in-2025/)
+
+### 🧠 Reverse Engineering, Kernel Hacking & Assembly
+13. **Kernel Hacking** (Tutorial video thumbnail)  
+    Source/Research: YouTube kernel hacking tutorials  
+    [Open example kernel hacking video →](https://www.youtube.com/watch?v=-c6yMIeVDOI)
+
+### 🌐 Full-Stack Web & Android App Development
+14. **Tech Stack 2025** (Popular technologies overview)  
+    Source/Research: 5ly.co blog  
+    [Open tech stack guide →](https://5ly.co/blog/ai-tech-stack/)
+
+These clickable links will open directly in a new tab when viewers click them—perfect for research or credits. If your profile platform supports full Markdown (e.g., GitHub README), it’ll work seamlessly. Let me know if you need adjustments or more alternatives! 🚀
+
+
+##  Featured Projects
+
+---
+
+### 1. MoodifyAI
+**Description:** AI model that detects emotions and recommends stress-relief solutions.  
+**Technologies:** TensorFlow · OpenCV · Keras · Matplotlib · Pandas
+
+---
+
+### 2. PaperMind AI
+**Description:** AI PDF assistant enabling natural-language chat with any document—powered by FAISS and LangChain.  
+**Technologies:** RAG · LangChain · PyTorch
+
+---
+
+### 3. YouTube-RAG-Chatbot
+**Description:** Jupyter Notebook–based chatbot for Q&A on YouTube videos using Retrieval-Augmented Generation.  
+**Technologies:** RAG · LangChain · Python · Jupyter
+
+---
+
+### 4. NFT Marketplace
+**Description:** Decentralized NFT platform with smart contracts.  
+**Technologies:** Solidity · Next.js · IPFS · Web3.js
+
+---
+
+### 5. EchoHive
+**Description:** Real-time multilingual chatroom with live translation.  
+**Technologies:** Flask · Google Translate API · Socket.io
+
+---
+
+### 6. Face Recognition
+**Description:** Real-time deep-learning face recognition application.  
+**Technologies:** OpenCV · TensorFlow · Dlib
+
+---
+
+##  Hugging Face Models
+
+From my Hugging Face profile, here are some standout models that embody the vision of **“Merging Consciousness and Code for a Secure Digital Future”**:
+
+- **Qwen3-4B** – A text classification model updated just minutes ago, showcasing continual improvement and mindful AI capabilities.  
+- **safetensors** – Token classification model designed with safety and structured architecture in mind.  
+- **mcp_using_gguf_model_in_terminal** – Token classification model built for secure terminal environments.  
+- **Pytorch_GenAI** – Text classification model leveraging generative AI principles.  
+- **cuda_setup_for_gguf** – Token classification model with focus on efficient and secure CUDA workflows.  
+- **Minimal_Large_Language_Model** – A lightweight yet powerful text classification model.  
+- **Advanced_Rag_Lora_Finetune** – Text classification model fine-tuned with RAG and LoRA—perfect synergy of memory-augmented learning and efficiency.  
+- **llama-3-8b-bnb-4bit-safetensor** – Compact and quantized model for resource-efficient text generation.  
+- **DCGAN** – Model tailored for generative tasks in text classification space.  
+- **stable-diffusion** – Text-to-audio model, blending creative generation with transformative AI.
+
+These resources reflect a thoughtful integration of conscious design, efficiency, and security in AI development.
+
+---
+
+##  Embodying the Vision
+
+All of these models reflect the ethos of **Merging Consciousness and Code for a Secure Digital Future**—where every algorithm and model isn't just powerful, but also aligned with ethos-driven innovation. From emotion-aware systems to secure generative pipelines, this collection demonstrates a balance of mindfulness, technical strength, and forward-focused AI.
+
+---
+
+Need this adapted for a specific context—like a personal website, GitHub README, or a presentation? I'd be happy to tailor the tone or structure for you.
+::contentReference[oaicite:0]{index=0}
+
+
+![Ankit's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ankitkushwaha90&show_icons=true&theme=tokyonight)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ankitkushwaha90&layout=compact&theme=tokyonight)
+
+</details>
+
+
+
+---
+
+##  Embodying the Vision
+
+All of these models reflect the ethos of **Merging Consciousness and Code for a Secure Digital Future**—where every algorithm and model isn't just powerful, but also aligned with ethos-driven innovation. From emotion-aware systems to secure generative pipelines, this collection demonstrates a balance of mindfulness, technical strength, and forward-focused AI.
+
+---
+
+Need this adapted for a specific context—like a personal website, GitHub README, or a presentation? I'd be happy to tailor the tone or structure for you.
+::contentReference[oaicite:0]{index=0}
+
+
+---
+
